@@ -156,6 +156,3 @@ added and run as the project develops.
 
 Phase 4 introduces bounded local OCR on changed frames.
 
-Do not treat Phases 1–3 as a functioning screen-analysis assistant.
-Change detection identifies that the screen changed; it does not read or
-interpret screen content.
